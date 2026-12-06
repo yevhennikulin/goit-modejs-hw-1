@@ -1,0 +1,53 @@
+# All MD except README
+*.md
+!README.md
+!**/README.md
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# Lock files
+package-lock.json
+yarn.lock
+
+# OS files
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.Spotlight-V100
+.Trashes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Test directories
+test-files/
+test-output/
+temp/
+tmp/
+
+# Output directories
+Sorted/
+Organized/
+output/
+out/
+
+# Coverage
+coverage/
+.nyc_output/
